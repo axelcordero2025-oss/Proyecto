@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividades | Responsabilidad y Compromiso</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+    <style>
+        .titulo-actividades {
+            text-align: center;
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 45px 25px;
+            background: linear-gradient(
+                135deg,
+                rgba(0,150,220,0.85),
+                rgba(65,220,180,0.85)
+            );
+            border: 3px solid white;
+            border-radius: 35px;
+            color: white;
+            box-shadow: 0 10px 25px rgba(0,100,170,0.3);
+        }
+
+        .titulo-actividades h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .titulo-actividades p {
+            font-size: 18px;
+            margin: 0;
+            opacity: 0.95;
+        }
+
+        .actividad {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: linear-gradient(
+                135deg,
+                rgba(255,255,255,0.9),
+                rgba(175,235,255,0.75)
+            );
+            border: 2px solid white;
+            border-radius: 30px;
+            box-shadow: 0 8px 20px rgba(0,100,170,0.2);
+        }
+
+        .actividad h2 {
+            color: #007eac;
+            margin-bottom: 15px;
+        }
+
+        .actividad p {
+            color: #075078;
+            margin-bottom: 15px;
+        }
+
+        .actividad ul {
+            padding-left: 25px;
+            color: #075078;
+        }
+
+        .actividad li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .reto {
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 35px;
+            background: linear-gradient(
+                135deg,
+                rgba(135,230,255,0.8),
+                rgba(120,240,190,0.8)
+            );
+            border: 3px solid white;
+            border-radius: 30px;
+            box-shadow: 0 8px 20px rgba(0,100,170,0.2);
+        }
+
+        .reto h2 {
+            color: #007eac;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .reto label {
+            display: block;
+            margin: 15px 0;
+            color: #075078;
+            font-weight: bold;
+        }
+
+        .reto input {
+            margin-right: 10px;
+            accent-color: #00a5c9;
+            transform: scale(1.2);
+        }
+
+        .progreso {
+            text-align: center;
+            font-weight: bold;
+            color: #007eac;
+            margin-top: 20px;
+        }
+
+        .barra-contenedor {
+            width: 100%;
+            max-width: 620px;
+            height: 18px;
+            margin: 18px auto 0;
+            background: rgba(255,255,255,0.65);
+            border: 1px solid rgba(0,126,172,0.25);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .barra-relleno {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #00a5c9, #2ec99a);
+            border-radius: 20px;
+            transition: width 0.35s ease;
+        }
+
+        .mensaje-final {
+            display: none;
+            text-align: center;
+            font-weight: bold;
+            color: #007eac;
+            margin-top: 12px;
+        }
+
+        .volver-contenedor {
+            text-align: center;
+            margin: 25px 0 50px;
+        }
+
+        .volver {
+            display: inline-block;
+            padding: 14px 34px;
+            background: linear-gradient(135deg, #00a5c9, #2ec99a);
+            color: white;
+            font-weight: bold;
+            font-size: 17px;
+            text-decoration: none;
+            border: 2px solid white;
+            border-radius: 30px;
+            box-shadow: 0 8px 20px rgba(0,100,170,0.25);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .volver:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(0,100,170,0.35);
+        }
+
+        @media (max-width: 600px) {
+            .titulo-actividades h1 {
+                font-size: 28px;
+            }
+
+            .actividad,
+            .reto {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="titulo-actividades">
+        <h1>Responsabilidad y Compromiso</h1>
+        <p>Actividades para reflexionar, practicar y asumir compromisos en la vida diaria.</p>
+    </header>
+
+    <section class="actividad">
+        <h2>Actividad 1 · Reflexión: ¿Qué es ser responsable?</h2>
+        <p>Lee con atención y responde en tu cuaderno:</p>
+        <ul>
+            <li>¿Qué significa para ti la palabra “responsabilidad”?</li>
+            <li>¿En qué situaciones del día a día pones en práctica el compromiso?</li>
+            <li>¿Qué diferencia hay entre cumplir una obligación por presión y hacerlo por compromiso propio?</li>
+            <li>¿Qué sucede cuando una persona no asume las consecuencias de sus actos?</li>
+        </ul>
+    </section>
+
+    <section class="actividad">
+        <h2>Actividad 2 · Analicemos casos</h2>
+        <p>Lee cada caso y escribe qué harías tú y por qué:</p>
+        <ul>
+            <li><strong>Caso 1:</strong> Se te olvidó entregar la tarea que sí habías hecho. ¿Qué actitud demuestra compromiso?</li>
+            <li><strong>Caso 2:</strong> Rompiste sin querer un material del salón. ¿Qué te corresponde hacer?</li>
+            <li><strong>Caso 3:</strong> Un compañero te pide copiar en el examen. ¿Cómo respondes con responsabilidad?</li>
+        </ul>
+    </section>
+
+    <section class="actividad">
+        <h2>Actividad 3 · Mi compromiso personal</h2>
+        <p>Completa la siguiente idea con tus propias palabras y compártela con el grupo:</p>
+        <p>“Yo me comprometo a ser responsable con…”</p>
+        <ul>
+            <li>Mis tareas y mis tiempos de estudio.</li>
+            <li>Mis palabras y mis acciones con las demás personas.</li>
+            <li>Los espacios y los recursos que comparto con la comunidad.</li>
+        </ul>
+    </section>
+
+    <section class="reto">
+        <h2>Tu reto: La checklist del compromiso</h2>
+
+        <p style="text-align: center; color: #075078; margin-bottom: 10px;">
+            Marca las acciones que cumples durante la semana y observa tu avance.
+        </p>
+
+        <label><input type="checkbox" class="accion" value="puntualidad">Llegar puntual a clase y a mis compromisos.</label>
+
+        <label><input type="checkbox" class="accion" value="tareas">Entregar mis tareas y trabajos a tiempo.</label>
+
+        <label><input type="checkbox" class="accion" value="materiales">Cuidar y respetar los materiales propios y compartidos.</label>
+
+        <label><input type="checkbox" class="accion" value="casa">Cumplir mis responsabilidades en casa (ordenar mi espacio y colaborar en las tareas del hogar).</label>
+
+        <label><input type="checkbox" class="accion" value="verdad">Decir la verdad y asumir las consecuencias de mis actos.</label>
+
+        <label><input type="checkbox" class="accion" value="respeto">Escuchar con respeto a mis compañeros y a mis maestros.</label>
+
+        <label><input type="checkbox" class="accion" value="ambiente">Cuidar el medio ambiente: reciclar y no desperdiciar agua ni luz.</label>
+
+        <label><input type="checkbox" class="accion" value="normas">Respetar los acuerdos y las normas del aula y de mi comunidad.</label>
+
+        <div class="barra-contenedor">
+            <div class="barra-relleno" id="barra-relleno"></div>
+        </div>
+
+        <p class="progreso" id="progreso">
+            Llevas 0 de 8 acciones cumplidas.
+        </p>
+
+        <p class="mensaje-final" id="mensaje-final">
+            ¡Felicidades! Completaste tu checklist de compromiso. Sigue así.
+        </p>
+    </section>
+
+    <div class="volver-contenedor">
+        <!-- CORREGIDO: ahora apunta a la función inicio() -->
+        <a class="volver" href="{{ url_for('inicio') }}">
+            Volver al inicio
+        </a>
+    </div>
+
+    <script>
+        const cajas = document.querySelectorAll(
+            '.reto input[type="checkbox"].accion'
+        );
+
+        const total = cajas.length;
+        const progreso = document.getElementById('progreso');
+        const barra = document.getElementById('barra-relleno');
+        const mensaje = document.getElementById('mensaje-final');
+
+        function actualizarProgreso() {
+
+            const hechas = Array.from(cajas).filter(function (c) {
+                return c.checked;
+            }).length;
+
+            progreso.textContent =
+                'Llevas ' + hechas + ' de ' + total + ' acciones cumplidas.';
+
+            barra.style.width = (hechas / total * 100) + '%';
+
+            mensaje.style.display =
+                hechas === total ? 'block' : 'none';
+        }
+
+        cajas.forEach(function (c) {
+            c.addEventListener('change', actualizarProgreso);
+        });
+
+        actualizarProgreso();
+    </script>
+
+</body>
+</html>

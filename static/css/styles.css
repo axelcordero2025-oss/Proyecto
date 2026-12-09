@@ -1,0 +1,415 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, "Segoe UI", system-ui, sans-serif;
+    color: #075078;
+    background-color: #dff3ff;
+    background-image: url("/static/img/Frutiger%20aero.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1, h2, h3, p, ul {
+    line-height: 1.6;
+}
+
+/* ---------- MENÚ ---------- */
+
+header {
+    margin: 20px auto;
+    width: 94%;
+    max-width: 1250px;
+    padding: 18px 25px;
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.95),
+        rgba(166,232,255,0.8)
+    );
+    border: 2px solid white;
+    border-radius: 35px;
+    box-shadow:
+        0 5px 20px rgba(0,100,180,0.25),
+        inset 0 3px 8px white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #0078b5;
+    text-shadow: 1px 2px 3px #b7edff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #075078;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00a7df;
+    text-shadow: 0 0 8px #6deaff;
+}
+
+/* ---------- PORTADA ---------- */
+
+.principal {
+    position: relative;
+    width: 92%;
+    max-width: 1250px;
+    margin: 35px auto;
+    padding: 110px 55px;
+    overflow: hidden;
+    border-radius: 40px;
+    border: 3px solid white;
+
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255,255,255,0.9), transparent 15%),
+        radial-gradient(circle at 15% 90%, rgba(111,255,190,0.7), transparent 25%),
+        linear-gradient(135deg, #008bd1, #31c9ed, #4ad6a1);
+
+    box-shadow:
+        0 12px 30px rgba(0,100,170,0.3),
+        inset 0 4px 15px rgba(255,255,255,0.8);
+}
+
+.contenido-principal {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: rgba(255,255,255,0.35);
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 7px 16px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.principal h1 {
+    color: white;
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    text-shadow: 2px 4px 7px rgba(0,70,120,0.4);
+}
+
+.principal p {
+    color: #ffffff;
+    font-size: 19px;
+    max-width: 650px;
+    margin-bottom: 30px;
+    text-shadow: 1px 2px 4px rgba(0,70,120,0.4);
+}
+
+/* ---------- BOTÓN BRILLANTE ---------- */
+
+.boton {
+    display: inline-block;
+    padding: 14px 32px;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        180deg,
+        #75e8ff,
+        #00a5e5 55%,
+        #0076bd
+    );
+
+    border: 2px solid white;
+
+    box-shadow:
+        0 5px 12px rgba(0,80,160,0.3),
+        inset 0 3px 5px rgba(255,255,255,0.8);
+
+    transition: 0.3s;
+}
+
+.boton:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,100,180,0.4);
+}
+
+/* ---------- BURBUJAS ---------- */
+
+.burbuja {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.9);
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        white,
+        rgba(150,235,255,0.5) 35%,
+        rgba(0,170,230,0.15) 75%
+    );
+
+    box-shadow:
+        inset 0 3px 8px white,
+        0 5px 15px rgba(0,100,180,0.2);
+}
+
+.burbuja-uno {
+    width: 90px;
+    height: 90px;
+    right: 12%;
+    top: 15%;
+}
+
+.burbuja-dos {
+    width: 45px;
+    height: 45px;
+    right: 27%;
+    bottom: 20%;
+}
+
+.burbuja-tres {
+    width: 25px;
+    height: 25px;
+    right: 8%;
+    bottom: 18%;
+}
+
+/* ---------- INTRODUCCIÓN ---------- */
+
+.introduccion {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 35px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.9),
+        rgba(190,244,255,0.65)
+    );
+
+    border: 2px solid white;
+    border-radius: 30px;
+
+    box-shadow:
+        0 8px 22px rgba(0,120,170,0.2),
+        inset 0 3px 8px white;
+}
+
+.icono-valor {
+    font-size: 48px;
+    text-shadow: 0 3px 8px rgba(0,100,150,0.2);
+}
+
+.introduccion h2,
+.valores h2 {
+    color: #007eac;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.introduccion p {
+    color: #075078;
+}
+
+/* ---------- TARJETAS ---------- */
+
+.valores {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+.tarjeta {
+    flex: 1 1 300px;
+    max-width: 450px;
+    padding: 35px 25px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.95),
+        rgba(173,239,255,0.65)
+    );
+
+    border: 2px solid white;
+    border-radius: 30px;
+
+    box-shadow:
+        0 8px 20px rgba(0,110,170,0.2),
+        inset 0 3px 8px white;
+
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,100,170,0.3);
+}
+
+.tarjeta h3 {
+    color: #008ba9;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    color: #075078;
+    margin-bottom: 14px;
+}
+
+.tarjeta ul {
+    padding-left: 22px;
+    text-align: left;
+    color: #075078;
+}
+
+.tarjeta li {
+    margin-bottom: 8px;
+}
+
+.tarjeta .boton {
+    margin-top: 8px;
+}
+
+/* ---------- MENSAJE ---------- */
+
+.mensaje {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #b1f3db, #8ce4f8);
+    border-top: 3px solid white;
+    border-bottom: 3px solid white;
+}
+
+.mensaje h2 {
+    color: #007e9e;
+    margin-bottom: 15px;
+}
+
+.mensaje p {
+    color: #075078;
+}
+
+/* ---------- PIE DE PÁGINA ---------- */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #075078;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.85),
+        rgba(115,215,240,0.9)
+    );
+
+    border-top: 2px solid white;
+}
+
+/* ---------- PÁGINAS INTERNAS ---------- */
+
+.principal.mini {
+    padding: 55px 35px;
+}
+
+.principal.mini h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.principal.mini p {
+    margin-bottom: 0;
+}
+
+.volver-zona {
+    text-align: center;
+    margin: 30px 0 50px;
+}
+
+/* ---------- CELULARES ---------- */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .principal {
+        padding: 75px 25px;
+    }
+
+    .principal h1 {
+        font-size: 34px;
+    }
+
+    .introduccion {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contenedor-tarjetas {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ---------- AJUSTES FINALES (translúcido sobre el fondo) ---------- */
+
+.principal {
+    background: transparent !important;
+}
+
+.introduccion,
+.tarjeta,
+.mensaje {
+    background: rgba(255, 255, 255, 0.35) !important;
+}
